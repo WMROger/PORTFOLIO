@@ -1053,19 +1053,32 @@ strong {
   grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
   gap: 1rem;
 }
+.cert-grid > li {
+  display: flex;
+}
 .cert {
   display: flex;
   align-items: center;
   gap: 1rem;
+  width: 100%;
   padding: 1.1rem 1.2rem;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border);
   background: var(--surface);
-  transition: border-color 0.25s, background 0.25s;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: zoom-in;
+  transition: border-color 0.25s, background 0.25s, transform 0.25s;
 }
 .cert:hover {
   border-color: var(--border-strong);
   background: var(--surface-2);
+  transform: translateY(-2px);
+}
+.cert:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
 .cert-icon {
   flex: none;
@@ -1088,14 +1101,64 @@ strong {
   background: rgba(139, 92, 246, 0.14);
   color: #b197fc;
 }
-.cert h3 {
+.cert-icon.data {
+  background: rgba(52, 211, 153, 0.12);
+  color: #34d399;
+}
+.cert-icon.ai {
+  background: rgba(244, 114, 182, 0.12);
+  color: #f472b6;
+}
+.cert-icon.biz {
+  background: rgba(251, 191, 36, 0.12);
+  color: #fbbf24;
+}
+.cert-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.cert-title {
   font-size: 0.98rem;
   font-weight: 600;
   line-height: 1.35;
 }
-.cert p {
+.cert-meta {
   color: var(--muted);
   font-size: 0.85rem;
+}
+.cert-view {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.8rem;
+  opacity: 0.55;
+  transition: opacity 0.25s, color 0.25s, background 0.25s;
+}
+.cert-view.multi {
+  width: auto;
+  gap: 0.3rem;
+  padding: 0 0.6rem;
+  grid-auto-flow: column;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+.cert:hover .cert-view,
+.cert:focus-visible .cert-view {
+  opacity: 1;
+  color: var(--accent-3);
+  background: rgba(34, 211, 238, 0.1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .cert:hover {
+    transform: none;
+  }
 }
 
 /* =========================================================
