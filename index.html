@@ -3,465 +3,669 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Luthar James Jimenez | IT Student Portfolio</title>
+    <title>Luthar James Jimenez | IT Student &amp; Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Luthar James Jimenez, BS IT student at Southwestern University building web, mobile, and AI-powered apps with React Native, Firebase, PHP, Kotlin, and JavaScript."
+    />
+    <meta name="theme-color" content="#0a0f1c" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Luthar James Jimenez | IT Student &amp; Developer" />
+    <meta
+      property="og:description"
+      content="Web, mobile, and networking projects by Luthar James Jimenez, including TrashTrack, a waste-collection app with a RAG AI chatbot."
+    />
+    <meta property="og:image" content="Assets/profile.jpg" />
+    <link rel="preload" as="image" href="Assets/profile.webp" type="image/webp" />
 
     <link rel="icon" href="Assets/favicons/favicon1.png" type="image/png" />
-    <!-- Social icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
     />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-
     <link rel="stylesheet" href="style.css" />
-    <meta
-      name="description"
-      content="Portfolio of Luthar James Jimenez — IT student focused on web, mobile, and networking. PHP, Firebase, SQL, Kotlin, JavaScript."
-    />
   </head>
 
   <body>
-    <nav class="navbar">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <!-- ===== Navigation ===== -->
+    <nav class="navbar" aria-label="Main">
       <div class="nav-container">
-        <a class="logo" href="#top" aria-label="Go to top">
-          Luthar Ja<span>mes Jimenez</span>
+        <a class="logo" href="#top" aria-label="Luthar James Jimenez, back to top">
+          <span class="logo-mark">LJ</span>
+          <span class="logo-text">Luthar <span>Jimenez</span></span>
         </a>
 
-        <div class="nav-links">
-          <a href="#projects">Portfolio</a>
-          <a href="#stack">Tech Stack</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <div class="nav-links" id="nav-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#journey">Journey</a>
           <a href="#certs">Certifications</a>
-          <a href="#contact" class="nav-cta">Contact</a>
-          <a href="resume.pdf" class="resume-btn" download>Download CV</a>
+          <a href="#contact">Contact</a>
+          <a href="resume.pdf" class="btn btn-primary btn-sm" download>
+            <i class="fa-solid fa-download" aria-hidden="true"></i> CV
+          </a>
         </div>
       </div>
     </nav>
 
-    <main class="container" id="top">
-      <header class="hero">
+    <main id="main">
+      <!-- ===== Hero ===== -->
+      <header class="hero container" id="top">
         <div class="hero-left">
-          <div class="hero-badge">
-            <span class="dot"></span>
-            <span
-              >BS Information Technology • Expected Graduation: Mar 2027</span
-            >
-          </div>
+          <p class="status">
+            <span class="pulse" aria-hidden="true"></span>
+            Open to internships &amp; OJT
+          </p>
 
           <h1>
-            Luthar James <span class="accent">Jimenez</span><br />
-            <span class="sub"
-              >Aspiring Software Engineer • Web/Mobile • Networking</span
-            >
+            Hi, I'm Luthar.<br />
+            <span class="gradient-text">I build apps that solve real problems.</span>
           </h1>
 
           <p class="hero-desc">
-            IT student at Southwestern University (Dean’s Lister) with hands-on
-            experience building academic web, Android, and software projects
-            using PHP, Firebase, Node, and Kotlin. I enjoy solving problems,
-            working in teams, and learning new technologies.
+            BS Information Technology student and Dean's Lister at
+            <strong>Southwestern University</strong> in Cebu, Philippines.
+            I build web and mobile apps with React Native, Firebase, PHP, and
+            Kotlin. My capstone, <strong>TrashTrack</strong>, is a
+            waste-collection app for Danao City with an AI chatbot.
           </p>
 
           <div class="hero-actions">
-            <a class="pill" href="#projects">View Projects</a>
-            <a
-              class="pill ghost"
-              href="https://github.com/wmroger"
-              target="_blank"
-              rel="noreferrer"
-              >GitHub</a
-            >
-            <a
-              class="pill ghost"
-              href="https://www.linkedin.com/in/luthar-james-jimenez-849b1b263/"
-              target="_blank"
-              rel="noreferrer"
-              >LinkedIn</a
-            >
-            <button class="pill ghost" type="button" onclick="copyEmail()">
-              Copy Email
-            </button>
+            <a class="btn btn-primary" href="#projects">
+              See my work <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+            </a>
+            <a class="btn btn-ghost" href="resume.pdf" download>
+              <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> Download CV
+            </a>
           </div>
 
-          <div class="hero-contact">
-            <a href="mailto:jimenezlutharjames@gmail.com"
-              >jimenezlutharjames@gmail.com</a
-            >
-            <span class="sep">•</span>
-            <a href="tel:+639234677614">+63 923 467 7614</a>
-          </div>
+          <ul class="hero-social" aria-label="Social links">
+            <li>
+              <a href="https://github.com/WMROger" target="_blank" rel="noreferrer" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/luthar-james-jimenez-849b1b263/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+            </li>
+            <li>
+              <button type="button" class="copy-email" aria-label="Copy email address">
+                <i class="fa-regular fa-envelope"></i>
+              </button>
+            </li>
+          </ul>
         </div>
 
         <aside class="hero-right">
-          <div class="profile-card">
-            <div class="profile-top">
+          <div class="photo-card">
+            <button
+              type="button"
+              class="photo-frame zoomable"
+              data-gallery="profile"
+              aria-label="View full-size photo of Luthar James Jimenez"
+            >
               <img
-                class="avatar-img"
-                src="Assets/Luthar.png"
-                alt="Luthar James Jimenez"
+                src="Assets/profile.webp"
+                alt="Portrait of Luthar James Jimenez"
+                width="896"
+                height="1200"
+                fetchpriority="high"
+                decoding="async"
               />
-              <div>
-                <p class="profile-name">Luthar James Jimenez</p>
-                <p class="profile-role">IT Student • Full-stack (Academic)</p>
-              </div>
-            </div>
-
-            <div class="profile-metrics">
-              <div class="metric">
-                <p class="metric-num">3+</p>
-                <p class="metric-label">Projects Built</p>
-              </div>
-              <div class="metric">
-                <p class="metric-num">7</p>
-                <p class="metric-label">Certifications</p>
-              </div>
-              <div class="metric">
-                <p class="metric-num">2027</p>
-                <p class="metric-label">Grad Target</p>
-              </div>
-            </div>
-
-            <div class="profile-tags">
-              <span>PHP</span><span>Firebase</span><span>SQL</span
-              ><span>Kotlin</span><span>JavaScript</span>
+              <span class="zoom-hint" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+            </button>
+            <div class="photo-tag">
+              <span class="mono">// based in</span>
+              <p>Cebu, Philippines</p>
             </div>
           </div>
         </aside>
+
+        <dl class="stats">
+          <div class="stat">
+            <dt>Projects built</dt>
+            <dd><span class="count" data-to="8">8</span>+</dd>
+          </div>
+          <div class="stat">
+            <dt>Certifications</dt>
+            <dd><span class="count" data-to="7">7</span></dd>
+          </div>
+          <div class="stat">
+            <dt>Years coding</dt>
+            <dd><span class="count" data-to="3">3</span>+</dd>
+          </div>
+          <div class="stat">
+            <dt>Graduating</dt>
+            <dd>2027</dd>
+          </div>
+        </dl>
       </header>
 
-      <section class="bento">
-        <!-- Primary / Capstone -->
-        <article class="tile capstone" id="projects">
-          <div class="tile-head">
-            <p class="label">Featured Project</p>
-            <h2>TrashTruck • TrashTrack RAG AI Chatbot App</h2>
+      <!-- ===== About ===== -->
+      <section class="section container" id="about">
+        <div class="section-head reveal">
+          <p class="eyebrow mono">01 / About</p>
+          <h2>A student who builds</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm an IT student who learns best by building. Since 2023 I've
+              worked on school and personal projects across the stack: websites
+              in HTML, CSS, and PHP, Android apps in Kotlin and Java,
+              cross-platform apps in React Native and Expo, and a Unity game.
+            </p>
+            <p>
+              I also have a networking background. I'm EnGenius-certified and
+              hold a TESDA certificate in setting up computer networks, so I
+              understand how apps run and how the network underneath them works.
+            </p>
+            <p>
+              I like working in teams, fixing problems, and learning new tools.
+              I'm looking for a place to apply what I know and keep growing in
+              tech.
+            </p>
           </div>
 
-          <p class="muted">
-            A React Native + Expo app with a Retrieval-Augmented Generation
-            (RAG) chatbot powered by Firebase, Groq API, and Firestore. Includes
-            real-time chat UI, document management for the knowledge base, and
-            Firebase backend integration.
-          </p>
-
-          <div class="chips">
-            <span>React Native</span><span>Expo</span><span>Firebase</span
-            ><span>Firestore</span><span>Groq API</span><span>TypeScript</span>
-          </div>
-
-          <div class="tile-links">
-            <a
-              class="link"
-              href="https://github.com/WMROger/TrashTruck"
-              target="_blank"
-              rel="noreferrer"
-              >Repository ↗</a
-            >
-            <a
-              class="link"
-              href="https://github.com/WMROger/TrashTruck#readme"
-              target="_blank"
-              rel="noreferrer"
-              >README ↗</a
-            >
-          </div>
-        </article>
-
-        <!-- About / Summary -->
-        <article class="tile about">
-          <h3>About</h3>
-          <p class="muted">
-            I’m an IT student at Southwestern University with skills in web
-            development, programming, and networking. I’ve earned certifications
-            in Java, HTML, UI/UX, and computer networks. I’m eager to apply my
-            skills in a real-world environment and grow as a tech professional.
-          </p>
-          <div class="mini-list">
-            <div>
-              <strong>Strengths:</strong> Teamwork, willingness to learn,
-              problem-solving
-            </div>
-            <div>
-              <strong>Focus:</strong> Web/Mobile apps + Networking foundations
-            </div>
-          </div>
-        </article>
-
-        <!-- Tech Stack -->
-        <article class="tile stack" id="stack">
-          <h3>Core Tech Stack</h3>
-          <div class="stack-grid">
-            <div class="stack-item">
-              <p class="stack-title">Web</p>
-              <p class="muted">HTML, CSS, JavaScript, Tailwind, PHP</p>
-            </div>
-            <div class="stack-item">
-              <p class="stack-title">Mobile</p>
-              <p class="muted">Kotlin, Android Studio, Firebase</p>
-            </div>
-            <div class="stack-item">
-              <p class="stack-title">Data</p>
-              <p class="muted">SQL, Firebase Firestore</p>
-            </div>
-            <div class="stack-item">
-              <p class="stack-title">Tools</p>
-              <p class="muted">Git, Docker, Unity 2D</p>
-            </div>
-            <div class="stack-item">
-              <p class="stack-title">Networking</p>
-              <p class="muted">OSI Model, TCP/IP, Cisco</p>
-            </div>
-          </div>
-        </article>
-
-        <!-- Experience -->
-        <article class="tile experience">
-          <h3>Experience</h3>
-          <div class="timeline">
-            <div class="tl-item">
-              <p class="tl-title">Programmer • Southwestern University</p>
-              <p class="tl-meta">Jul 2023 – Present</p>
-              <ul class="tl-bullets">
-                <li>
-                  Built and deployed 3+ academic web/Android/software projects
-                  using PHP, Firebase, Node, and Kotlin.
-                </li>
-                <li>
-                  Earned 7 certifications (Java, HTML, UI/UX, networking) to
-                  strengthen technical foundation.
-                </li>
-                <li>
-                  Collaborated in teams, practiced debugging, version control,
-                  and project documentation.
-                </li>
-              </ul>
-            </div>
-          </div>
-        </article>
-
-        <!-- Projects -->
-        <article class="tile projects">
-          <h3>Selected Projects</h3>
-          <img
-            class="proj-img"
-            src="Assets/projects/HeavyMetals.png"
-            alt="HeavyMetals project screenshot"
-          />
-
-          <div class="project-grid">
-            <a
-              class="proj-card"
-              href="https://github.com/WMROger/TrashTruck"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <p class="proj-title">TrashTruck • TrashTrack RAG AI Chatbot</p>
-              <p class="muted">
-                React Native + Expo chatbot using RAG with Firebase + Firestore
-                and Groq API for AI responses.
-              </p>
-              <div class="chips small">
-                <span>Expo</span><span>Firebase</span><span>Firestore</span
-                ><span>TypeScript</span>
-              </div>
-            </a>
-
-            <a
-              class="proj-card"
-              href="https://github.com/WMROger/Davidson-s-Athletics"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <p class="proj-title">
-                Davidson’s Athletics • React + Vite Web App
-              </p>
-              <p class="muted">
-                Web development project built with React and Vite (frontend
-                structure and modern tooling).
-              </p>
-              <div class="chips small">
-                <span>React</span><span>Vite</span><span>JavaScript</span>
-              </div>
-            </a>
-
-            <a
-              class="proj-card"
-              href="https://github.com/WMROger/KotlinCamotes"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <p class="proj-title">KotlinCamotes • Android App</p>
-              <p class="muted">
-                Kotlin-based Android project (team/academic build).
-              </p>
-              <div class="chips small">
-                <span>Kotlin</span><span>Android</span>
-              </div>
-            </a>
-
-            <a
-              class="proj-card"
-              href="https://github.com/WMROger/QRCodeGenerator"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <p class="proj-title">QRCodeGenerator • Web Tool</p>
-
-              <p class="muted">
-                Simple QR code generator project. Includes a live deployed link.
-              </p>
-
-              <div class="chips small"><span>HTML</span><span>Web</span></div>
-
-              <div class="proj-actions">
-                <span class="proj-action">Repo ↗</span>
-
-                <a
-                  class="proj-demo"
-                  href="https://qr-code-generator-seven-phi.vercel.app/"
-                  target="_blank"
-                  rel="noreferrer"
-                  onclick="event.stopPropagation()"
-                >
-                  Live Demo ↗
-                </a>
-              </div>
-            </a>
-          </div>
-
-          <!-- <p class="note muted">
-            Pro tip: Add 1 screenshot per project (even just 1 image) — it makes
-            recruiters stay longer on your page.
-          </p> -->
-        </article>
-
-        <!-- Certifications -->
-        <article class="tile certs" id="certs">
-          <h3>Licenses & Certifications</h3>
-          <ul class="cert-list">
-            <li>
-              <strong>Java Programming</strong> — Great Learning (Mar 2024)
+          <ul class="about-cards">
+            <li class="about-card reveal">
+              <i class="fa-solid fa-mobile-screen" aria-hidden="true"></i>
+              <h3>Mobile &amp; Web</h3>
+              <p>React Native, Expo, Kotlin, PHP, and JavaScript apps with Firebase backends.</p>
             </li>
-            <li>
-              <strong>Java Programming for Beginners</strong> —
-              simplilearn|SkillUp (Jan 2025)
+            <li class="about-card reveal">
+              <i class="fa-solid fa-robot" aria-hidden="true"></i>
+              <h3>AI integration</h3>
+              <p>RAG chatbots that answer from your own documents using the Groq API.</p>
             </li>
-            <li>
-              <strong>Introduction to HTML</strong> — simplilearn|SkillUp (Jan
-              2024)
+            <li class="about-card reveal">
+              <i class="fa-solid fa-network-wired" aria-hidden="true"></i>
+              <h3>Networking</h3>
+              <p>TCP/IP, the OSI model, and hands-on network setup (EnGenius, TESDA).</p>
             </li>
-            <li>
-              <strong>Introduction to Graphic Design; Basics of UI/UX</strong> —
-              simplilearn|SkillUp (Jan 2024)
-            </li>
-            <li>
-              <strong>EnGenius Certified Network Professional</strong> —
-              EnGenius (Oct 2024)
-            </li>
-            <li>
-              <strong>EnGenius Certified Network Specialist</strong> — EnGenius
-              (Oct 2024)
-            </li>
-            <li>
-              <strong>Setting Up Computer Networks</strong> — TESDA (Sep 2024)
+            <li class="about-card reveal">
+              <i class="fa-solid fa-pen-ruler" aria-hidden="true"></i>
+              <h3>UI/UX</h3>
+              <p>Mobile and web interface design, from mockup to working screens.</p>
             </li>
           </ul>
-        </article>
+        </div>
+      </section>
 
-        <!-- Education + Languages -->
-        <article class="tile education">
-          <h3>Education</h3>
-          <div class="edu">
-            <p>
-              <strong>Bachelor of Science in Information Technology</strong>
+      <!-- ===== Projects ===== -->
+      <section class="section container" id="projects">
+        <div class="section-head reveal">
+          <p class="eyebrow mono">02 / Projects</p>
+          <h2>Things I've built</h2>
+        </div>
+
+        <!-- Featured -->
+        <article class="featured reveal">
+          <div class="featured-body">
+            <p class="featured-label">
+              <i class="fa-solid fa-star" aria-hidden="true"></i> Capstone project
             </p>
-            <p class="muted">Southwestern University</p>
-            <p class="muted">Expected finish: Mar 2027 • Dean’s Lister</p>
+            <h3>TrashTrack</h3>
+            <p class="featured-sub">Waste collection tracking for Danao City</p>
+            <p>
+              A cross-platform app that connects residents, garbage-truck
+              drivers, and city administrators. Residents see collection
+              schedules and announcements, drivers get their own portal with GPS
+              tracking, and admins manage everything from one place. A
+              <strong>RAG AI chatbot</strong> answers questions using the city's
+              own waste-management documents.
+            </p>
+
+            <ul class="feature-list">
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> GPS collection tracking</li>
+              <li><i class="fa-solid fa-comments" aria-hidden="true"></i> RAG chatbot (Groq + LLaMA)</li>
+              <li><i class="fa-solid fa-users" aria-hidden="true"></i> Resident, driver &amp; admin portals</li>
+              <li><i class="fa-solid fa-lock" aria-hidden="true"></i> Google / Facebook sign-in</li>
+            </ul>
+
+            <ul class="chips" aria-label="Tech used">
+              <li>React Native</li><li>Expo</li><li>TypeScript</li><li>Firebase</li>
+              <li>Firestore</li><li>Cloud Functions</li><li>Groq API</li>
+            </ul>
+
+            <div class="featured-actions">
+              <a class="btn btn-primary btn-sm" href="https://github.com/WMROger/TrashTrack-Public" target="_blank" rel="noreferrer">
+                <i class="fa-brands fa-github" aria-hidden="true"></i> View repository
+              </a>
+            </div>
           </div>
 
-          <div class="divider"></div>
-
-          <h3>Languages</h3>
-          <p class="muted">Cebuano • English • Tagalog</p>
+          <div class="featured-visual">
+            <button
+              type="button"
+              class="browser zoomable"
+              data-gallery="trashtrack"
+              data-index="0"
+              aria-label="View TrashTrack screenshots, starting with the web landing page"
+            >
+              <span class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+              <img
+                src="Assets/projects/trashtrack-landing-thumb.webp"
+                alt="TrashTrack Danao web landing page"
+                width="900"
+                height="563"
+                loading="lazy"
+                decoding="async"
+              />
+            </button>
+            <button
+              type="button"
+              class="phone zoomable"
+              data-gallery="trashtrack"
+              data-index="1"
+              aria-label="View TrashTrack screenshots, starting with the mobile login screen"
+            >
+              <span class="phone-notch" aria-hidden="true"></span>
+              <img
+                src="Assets/projects/trashtrack-login-thumb.webp"
+                alt="TrashTrack mobile login screen"
+                width="560"
+                height="1212"
+                loading="lazy"
+                decoding="async"
+              />
+            </button>
+            <span class="gallery-count" aria-hidden="true"><i class="fa-regular fa-images"></i> 4 screenshots</span>
+          </div>
         </article>
 
-        <!-- Contact / Hire -->
-        <article class="tile contact" id="contact">
-          <h3>Let’s Connect</h3>
-          <p class="muted">
-            I’m looking for opportunities where I can apply my skills and grow
-            in the tech industry.
+        <!-- Filters -->
+        <div class="filters reveal" role="group" aria-label="Filter projects">
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter" data-filter="web" aria-pressed="false">Web</button>
+          <button type="button" class="filter" data-filter="mobile" aria-pressed="false">Mobile</button>
+          <button type="button" class="filter" data-filter="design" aria-pressed="false">UI/UX</button>
+          <button type="button" class="filter" data-filter="game" aria-pressed="false">Game</button>
+        </div>
+
+        <ul class="project-grid">
+          <li class="project reveal" data-tags="web">
+            <button type="button" class="project-media zoomable" data-gallery="sisigbar" aria-label="View Señora Sisig Bar screenshot">
+              <img src="Assets/projects/sisigbar-thumb.webp" alt="Señora Sisig Bar website About page" loading="lazy" decoding="async" width="900" height="431" />
+              <span class="zoom-hint" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+            </button>
+            <div class="project-body">
+              <p class="project-type mono">Website</p>
+              <h3>Señora Sisig Bar</h3>
+              <p>A multi-page website for a local restaurant, with home, menu, about, locations, and order pages and a warm wood-and-gold look.</p>
+              <ul class="chips small"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            </div>
+          </li>
+
+          <li class="project reveal" data-tags="design mobile">
+            <button type="button" class="project-media media-phone zoomable" data-gallery="waveaway" aria-label="View WaveAway screenshot">
+              <img src="Assets/projects/waveaway-thumb.webp" alt="WaveAway app sign-in screen" loading="lazy" decoding="async" width="560" height="1184" />
+              <span class="zoom-hint" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+            </button>
+            <div class="project-body">
+              <p class="project-type mono">Mobile UI/UX</p>
+              <h3>WaveAway</h3>
+              <p>Onboarding and sign-in screens for a mobile app, with an ocean theme, email and Google sign-in, and a clean form layout.</p>
+              <ul class="chips small"><li>UI/UX</li><li>Mobile</li><li>Prototyping</li></ul>
+            </div>
+          </li>
+
+          <li class="project reveal" data-tags="mobile design">
+            <button type="button" class="project-media media-phone zoomable" data-gallery="heavymetals" aria-label="View HeavyMetals screenshot">
+              <img src="Assets/projects/heavymetals-thumb.webp" alt="HeavyMetals fitness app dashboard" loading="lazy" decoding="async" width="286" height="621" />
+              <span class="zoom-hint" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+            </button>
+            <div class="project-body">
+              <p class="project-type mono">Android app</p>
+              <h3>HeavyMetals</h3>
+              <p>A fitness tracker app with workout quick-start, recommendations, a 100-exercise library, body measurements, and progress tracking.</p>
+              <ul class="chips small"><li>Android</li><li>Mobile</li><li>UI/UX</li></ul>
+            </div>
+          </li>
+
+          <li class="project reveal" data-tags="web">
+            <button type="button" class="project-media zoomable" data-gallery="davidson" aria-label="View Davidson's Athletics screenshots (3)">
+              <img src="Assets/projects/davidson-teams-thumb.webp" alt="Davidson's Athletics custom team shirts section" loading="lazy" decoding="async" width="900" height="563" />
+              <span class="zoom-hint" aria-hidden="true"><i class="fa-regular fa-images"></i> 3</span>
+            </button>
+            <div class="project-body">
+              <p class="project-type mono">Web app</p>
+              <h3>Davidson's Athletics</h3>
+              <p>An online sportswear shop with a product catalog, custom team-shirt ordering by sleeve and neck style, and customer login, built with React and Firebase.</p>
+              <ul class="chips small"><li>React</li><li>Vite</li><li>Tailwind CSS</li><li>Firebase</li></ul>
+              <div class="project-links">
+                <a href="https://github.com/WMROger/Davidson-s-Athletics" target="_blank" rel="noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="project reveal" data-tags="mobile">
+            <button type="button" class="project-media media-phone zoomable" data-gallery="kotlincamotes" aria-label="View KotlinCamotes screenshots (2)">
+              <img src="Assets/projects/kotlincamotes-map-thumb.webp" alt="KotlinCamotes map of the Camotes Islands" loading="lazy" decoding="async" width="560" height="1257" />
+              <span class="zoom-hint" aria-hidden="true"><i class="fa-regular fa-images"></i> 2</span>
+            </button>
+            <div class="project-body">
+              <p class="project-type mono">Android app</p>
+              <h3>KotlinCamotes</h3>
+              <p>A team-built Android app for the Camotes Islands with Firebase and Google sign-in, an interactive MapLibre map, GCash payments through PayMongo, and an animated bottom tab bar.</p>
+              <ul class="chips small"><li>Kotlin</li><li>Firebase</li><li>MapLibre</li><li>PayMongo</li></ul>
+              <div class="project-links">
+                <a href="https://github.com/WMROger/KotlinCamotes" target="_blank" rel="noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="project reveal" data-tags="game">
+            <button type="button" class="project-media zoomable" data-gallery="goos" aria-label="View Goo's Ascension title art">
+              <img src="Assets/projects/goos-ascension-thumb.webp" alt="Goo's Ascension title art: a glowing slime in an underwater temple" loading="lazy" decoding="async" width="900" height="470" />
+              <span class="zoom-hint" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+            </button>
+            <div class="project-body">
+              <p class="project-type mono">Game</p>
+              <h3>Goo's Ascension</h3>
+              <p>Our team's first game, a 2D action platformer in Unity. You play a slime that transforms into a human, with dashing, sword combos, charged gun shots, parries, and a multi-phase boss fight.</p>
+              <ul class="chips small"><li>Unity</li><li>C#</li><li>Game Dev</li></ul>
+              <div class="project-links">
+                <a href="https://github.com/WMROger/Goos-Ascension" target="_blank" rel="noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="project reveal" data-tags="web">
+            <button type="button" class="project-media zoomable" data-gallery="qr" aria-label="View QR Studio screenshots (3)">
+              <img src="Assets/projects/qr-generator-wifi-thumb.webp" alt="QR Studio creating a green dotted Wi-Fi QR code" loading="lazy" decoding="async" width="900" height="563" />
+              <span class="zoom-hint" aria-hidden="true"><i class="fa-regular fa-images"></i> 3</span>
+            </button>
+            <div class="project-body">
+              <p class="project-type mono">Web tool</p>
+              <h3>QR Studio</h3>
+              <p>A QR code generator for links, text, Wi-Fi logins, email and phone numbers. Live preview, square, rounded or dot styles, custom colors with a scan-safety check, and PNG or SVG export, all in the browser.</p>
+              <ul class="chips small"><li>JavaScript</li><li>Canvas</li><li>SVG</li><li>CSS</li></ul>
+              <div class="project-links">
+                <a href="https://qr-code-generator-seven-phi.vercel.app/" target="_blank" rel="noreferrer"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live demo</a>
+                <a href="https://github.com/WMROger/QRCodeGenerator" target="_blank" rel="noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+              </div>
+            </div>
+          </li>
+        </ul>
+
+        <p class="more reveal">
+          More on GitHub:
+          <a href="https://github.com/WMROger?tab=repositories" target="_blank" rel="noreferrer">github.com/WMROger <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </p>
+      </section>
+
+      <!-- ===== Skills ===== -->
+      <section class="section container" id="skills">
+        <div class="section-head reveal">
+          <p class="eyebrow mono">03 / Skills</p>
+          <h2>My toolbox</h2>
+        </div>
+
+        <div class="skill-logos reveal">
+          <figure><img src="Assets/skills/html-logo.png" alt="" loading="lazy" /><figcaption>HTML</figcaption></figure>
+          <figure><img src="Assets/skills/css-logo.png" alt="" loading="lazy" /><figcaption>CSS</figcaption></figure>
+          <figure><img src="Assets/skills/js-logo.png" alt="" loading="lazy" /><figcaption>JavaScript</figcaption></figure>
+          <figure><img src="Assets/skills/python-logo.png" alt="" loading="lazy" /><figcaption>Python</figcaption></figure>
+          <figure><img src="Assets/skills/android-logo.png" alt="" loading="lazy" /><figcaption>Android</figcaption></figure>
+        </div>
+
+        <div class="skill-groups">
+          <div class="skill-group reveal">
+            <h3><i class="fa-solid fa-code" aria-hidden="true"></i> Languages</h3>
+            <ul class="chips"><li>JavaScript</li><li>TypeScript</li><li>PHP</li><li>Kotlin</li><li>Java</li><li>Python</li><li>SQL</li><li>C#</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Frameworks</h3>
+            <ul class="chips"><li>React Native</li><li>Expo</li><li>React</li><li>Vite</li><li>Tailwind CSS</li><li>Node.js</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><i class="fa-solid fa-database" aria-hidden="true"></i> Backend &amp; data</h3>
+            <ul class="chips"><li>Firebase Auth</li><li>Firestore</li><li>Cloud Functions</li><li>SQL</li><li>Groq API</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i> Tools</h3>
+            <ul class="chips"><li>Git &amp; GitHub</li><li>Android Studio</li><li>Unity</li><li>Docker</li><li>Vercel</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><i class="fa-solid fa-network-wired" aria-hidden="true"></i> Networking</h3>
+            <ul class="chips"><li>TCP/IP</li><li>OSI Model</li><li>Network Setup</li><li>Cisco</li><li>EnGenius</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><i class="fa-solid fa-handshake" aria-hidden="true"></i> Soft skills</h3>
+            <ul class="chips"><li>Teamwork</li><li>Problem solving</li><li>Willingness to learn</li><li>Hard working</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Journey ===== -->
+      <section class="section container" id="journey">
+        <div class="section-head reveal">
+          <p class="eyebrow mono">04 / Journey</p>
+          <h2>Experience &amp; education</h2>
+        </div>
+
+        <div class="journey-grid">
+          <ol class="timeline">
+            <li class="tl-item reveal">
+              <p class="tl-date mono">Jul 2023 – Present</p>
+              <h3>Student Programmer</h3>
+              <p class="tl-org">Southwestern University</p>
+              <ul>
+                <li>Built 8+ academic and personal projects across web, Android, cross-platform mobile, and games.</li>
+                <li>Developed TrashTrack, a Firebase-backed app with a RAG AI chatbot, as a capstone project for Danao City.</li>
+                <li>Worked in teams using Git for version control, debugging, and project documentation.</li>
+              </ul>
+            </li>
+            <li class="tl-item reveal">
+              <p class="tl-date mono">Expected Mar 2027</p>
+              <h3>BS Information Technology</h3>
+              <p class="tl-org">Southwestern University · Cebu City</p>
+              <ul>
+                <li>Dean's Lister</li>
+                <li>Focus areas: software development, mobile apps, and computer networking.</li>
+              </ul>
+            </li>
+          </ol>
+
+          <figure class="campus reveal">
+            <button type="button" class="campus-img zoomable" data-gallery="campus" aria-label="View full-size photo of Southwestern University">
+              <img src="Assets/education/swu.webp" alt="Southwestern University campus in Cebu City" loading="lazy" decoding="async" width="900" height="602" />
+              <span class="zoom-hint" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+            </button>
+            <figcaption>
+              <span class="mono">Languages</span>
+              Cebuano · English · Tagalog
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ===== Certifications ===== -->
+      <section class="section container" id="certs">
+        <div class="section-head reveal">
+          <p class="eyebrow mono">05 / Certifications</p>
+          <h2>Licenses &amp; certifications</h2>
+        </div>
+
+        <ul class="cert-grid">
+          <li class="cert reveal"><span class="cert-icon net"><i class="fa-solid fa-wifi" aria-hidden="true"></i></span><div><h3>EnGenius Certified Network Professional</h3><p>EnGenius · Oct 2024</p></div></li>
+          <li class="cert reveal"><span class="cert-icon net"><i class="fa-solid fa-tower-broadcast" aria-hidden="true"></i></span><div><h3>EnGenius Certified Network Specialist</h3><p>EnGenius · Oct 2024</p></div></li>
+          <li class="cert reveal"><span class="cert-icon net"><i class="fa-solid fa-ethernet" aria-hidden="true"></i></span><div><h3>Setting Up Computer Networks</h3><p>TESDA · Sep 2024</p></div></li>
+          <li class="cert reveal"><span class="cert-icon code"><i class="fa-brands fa-java" aria-hidden="true"></i></span><div><h3>Java Programming for Beginners</h3><p>Simplilearn SkillUp · Jan 2025</p></div></li>
+          <li class="cert reveal"><span class="cert-icon code"><i class="fa-brands fa-java" aria-hidden="true"></i></span><div><h3>Java Programming</h3><p>Great Learning · Mar 2024</p></div></li>
+          <li class="cert reveal"><span class="cert-icon code"><i class="fa-brands fa-html5" aria-hidden="true"></i></span><div><h3>Introduction to HTML</h3><p>Simplilearn SkillUp · Jan 2024</p></div></li>
+          <li class="cert reveal"><span class="cert-icon design"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i></span><div><h3>Intro to Graphic Design; Basics of UI/UX</h3><p>Simplilearn SkillUp · Jan 2024</p></div></li>
+        </ul>
+      </section>
+
+      <!-- ===== Contact ===== -->
+      <section class="section container" id="contact">
+        <div class="contact-card reveal">
+          <p class="eyebrow mono">06 / Contact</p>
+          <h2>Let's work together</h2>
+          <p>
+            I'm looking for internship, OJT, and junior roles in web, mobile,
+            or IT. If you have an opportunity or a project in mind, send me a
+            message.
           </p>
 
           <div class="contact-actions">
-            <a class="pill light" href="mailto:jimenezlutharjames@gmail.com"
-              >Email Me ↗</a
-            >
-            <a class="pill light" href="tel:+639234677614">Call ↗</a>
+            <a class="btn btn-primary" href="mailto:jimenezlutharjames@gmail.com">
+              <i class="fa-regular fa-envelope" aria-hidden="true"></i> Email me
+            </a>
+            <button type="button" class="btn btn-ghost copy-email">
+              <i class="fa-regular fa-copy" aria-hidden="true"></i> Copy email
+            </button>
           </div>
 
-          <p class="muted small">
-            If you want, I can also help you write a short “Internship
-            Objective” paragraph tailored to a specific job role.
-          </p>
-        </article>
+          <ul class="contact-meta">
+            <li><i class="fa-regular fa-envelope" aria-hidden="true"></i> <a href="mailto:jimenezlutharjames@gmail.com">jimenezlutharjames@gmail.com</a></li>
+            <li><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:+639234677614">+63 923 467 7614</a></li>
+            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Cebu, Philippines</li>
+          </ul>
+        </div>
       </section>
-
-      <footer class="footer">
-        <p>
-          © <span id="year"></span> Luthar James Jimenez • Built with HTML/CSS
-        </p>
-      </footer>
     </main>
 
-    <script>
-      function copyEmail() {
-        navigator.clipboard.writeText("jimenezlutharjames@gmail.com");
-        alert("Email copied to clipboard!");
-      }
-      document.getElementById("year").textContent = new Date().getFullYear();
-    </script>
-  </body>
-  <footer class="footer">
-    <p>© <span id="year"></span> Luthar James Jimenez • Built with HTML/CSS</p>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>© <span id="year">2026</span> Luthar James Jimenez</p>
+        <ul class="footer-social" aria-label="Social links">
+          <li><a href="https://github.com/WMROger" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
+          <li><a href="https://www.linkedin.com/in/luthar-james-jimenez-849b1b263/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+          <li><a href="https://www.facebook.com/lutharjamesjimenez7" target="_blank" rel="noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+          <li><a href="https://www.instagram.com/james.luthar/" target="_blank" rel="noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+        </ul>
+        <a class="to-top" href="#top">Back to top <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+      </div>
+    </footer>
 
-    <div class="footer-social">
-      <a
-        href="https://www.facebook.com/lutharjamesjimenez7"
-        target="_blank"
-        rel="noreferrer"
-        aria-label="Facebook"
-      >
-        <i class="fa-brands fa-facebook"></i>
-      </a>
-      <a
-        href="https://www.instagram.com/james.luthar/"
-        target="_blank"
-        rel="noreferrer"
-        aria-label="Instagram"
-      >
-        <i class="fa-brands fa-instagram"></i>
-      </a>
-      <a
-        href="https://www.linkedin.com/in/luthar-james-jimenez-849b1b263/"
-        target="_blank"
-        rel="noreferrer"
-        aria-label="LinkedIn"
-      >
-        <i class="fa-brands fa-linkedin"></i>
-      </a>
-      <a
-        href="https://github.com/wmroger"
-        target="_blank"
-        rel="noreferrer"
-        aria-label="GitHub"
-      >
-        <i class="fa-brands fa-github"></i>
-      </a>
-    </div>
-  </footer>
+    <div class="toast" role="status" aria-live="polite"></div>
+
+    <!-- ===== Image viewer ===== -->
+    <dialog class="lightbox" aria-label="Image viewer">
+      <div class="lb-top">
+        <p class="lb-title"></p>
+        <p class="lb-counter mono" aria-live="polite"></p>
+        <button type="button" class="lb-btn lb-close" aria-label="Close image viewer">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="lb-stage">
+        <button type="button" class="lb-btn lb-nav lb-prev" aria-label="Previous image">
+          <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+        </button>
+        <figure class="lb-figure">
+          <div class="lb-spinner" aria-hidden="true"></div>
+          <img class="lb-img" alt="" />
+          <figcaption class="lb-caption"></figcaption>
+        </figure>
+        <button type="button" class="lb-btn lb-nav lb-next" aria-label="Next image">
+          <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="lb-thumbs" role="group" aria-label="All images in this gallery"></div>
+    </dialog>
+
+    <!-- Full-resolution images for the viewer -->
+    <script type="application/json" id="galleries">
+      {
+        "profile": {
+          "title": "Luthar James Jimenez",
+          "images": [
+            { "src": "Assets/profile.webp", "w": 896, "h": 1200, "caption": "Luthar James Jimenez" }
+          ]
+        },
+        "trashtrack": {
+          "title": "TrashTrack",
+          "images": [
+            { "src": "Assets/projects/trashtrack-landing.webp", "thumb": "Assets/projects/trashtrack-landing-thumb.webp", "w": 2400, "h": 1500, "caption": "Web landing page for TrashTrack Danao" },
+            { "src": "Assets/projects/trashtrack-login.webp", "thumb": "Assets/projects/trashtrack-login-thumb.webp", "w": 1236, "h": 2676, "caption": "Resident login with Google, Facebook and driver QR-badge sign-in" },
+            { "src": "Assets/projects/trashtrack-mobile.webp", "thumb": "Assets/projects/trashtrack-mobile-thumb.webp", "w": 1236, "h": 2676, "caption": "Landing page on mobile" },
+            { "src": "Assets/projects/trashtrack-admin.webp", "thumb": "Assets/projects/trashtrack-admin-thumb.webp", "w": 2400, "h": 1500, "caption": "CENRO admin portal login" }
+          ]
+        },
+        "sisigbar": {
+          "title": "Señora Sisig Bar",
+          "images": [
+            { "src": "Assets/projects/sisigbar.webp", "w": 1905, "h": 913, "caption": "About page of the restaurant website" }
+          ]
+        },
+        "waveaway": {
+          "title": "WaveAway",
+          "images": [
+            { "src": "Assets/projects/waveaway.webp", "w": 1536, "h": 3248, "caption": "Onboarding and sign-in screen" }
+          ]
+        },
+        "heavymetals": {
+          "title": "HeavyMetals",
+          "images": [
+            { "src": "Assets/projects/heavymetals.webp", "w": 286, "h": 621, "caption": "Fitness tracker dashboard" }
+          ]
+        },
+        "davidson": {
+          "title": "Davidson's Athletics",
+          "images": [
+            { "src": "Assets/projects/davidson-teams.webp", "thumb": "Assets/projects/davidson-teams-thumb.webp", "w": 2400, "h": 1500, "caption": "Custom team shirts and services" },
+            { "src": "Assets/projects/davidson-styles.webp", "thumb": "Assets/projects/davidson-styles-thumb.webp", "w": 2400, "h": 1500, "caption": "Choosing a custom shirt style" },
+            { "src": "Assets/projects/davidson-home.webp", "thumb": "Assets/projects/davidson-home-thumb.webp", "w": 2400, "h": 1500, "caption": "Home page hero carousel" }
+          ]
+        },
+        "kotlincamotes": {
+          "title": "KotlinCamotes",
+          "images": [
+            { "src": "Assets/projects/kotlincamotes-map.webp", "thumb": "Assets/projects/kotlincamotes-map-thumb.webp", "w": 1080, "h": 2424, "caption": "Interactive map of the Camotes Islands" },
+            { "src": "Assets/projects/kotlincamotes-login.webp", "thumb": "Assets/projects/kotlincamotes-login-thumb.webp", "w": 1080, "h": 2424, "caption": "Login with email or Google" }
+          ]
+        },
+        "goos": {
+          "title": "Goo's Ascension",
+          "images": [
+            { "src": "Assets/projects/goos-ascension.webp", "w": 2400, "h": 1254, "caption": "Title art" }
+          ]
+        },
+        "qr": {
+          "title": "QR Studio",
+          "images": [
+            { "src": "Assets/projects/qr-generator-wifi.webp", "thumb": "Assets/projects/qr-generator-wifi-thumb.webp", "w": 2560, "h": 1600, "caption": "Wi-Fi login code in the dots style" },
+            { "src": "Assets/projects/qr-generator.webp", "thumb": "Assets/projects/qr-generator-thumb.webp", "w": 2560, "h": 1600, "caption": "Link code in the rounded style" },
+            { "src": "Assets/projects/qr-generator-mobile.webp", "thumb": "Assets/projects/qr-generator-mobile-thumb.webp", "w": 1170, "h": 2532, "caption": "On a phone" }
+          ]
+        },
+        "campus": {
+          "title": "Southwestern University",
+          "images": [
+            { "src": "Assets/education/swu.webp", "w": 900, "h": 602, "caption": "Southwestern University campus, Cebu City" }
+          ]
+        }
+      }
+    </script>
+
+    <script src="script.js" defer></script>
+  </body>
 </html>
